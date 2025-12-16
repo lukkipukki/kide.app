@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="UTF-8">
+<title>Ticket</title>
+
+<style>
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial;
+    background: #f2f2f7;
+  }
+
+  .header {
+    background: #5b3aa4;
+    height: 60px;
+  }
+
+  .card {
+    background: white;
+    margin: 16px;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  }
+
+  .image {
+    height: 160px;
+    background: linear-gradient(to bottom, rgba(0,0,0,.3), rgba(0,0,0,.7)),
+                url('https://images.unsplash.com/photo-1504805572947-34fad45aed93');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 16px;
+  }
+
+  .image h1 {
+    font-size: 18px;
+    margin: 0 0 6px 0;
+  }
+
+  .image p {
+    margin: 0;
+    font-size: 14px;
+    opacity: .9;
+  }
+
+  .price {
+    margin-top: 8px;
+    font-weight: bold;
+  }
+
+  .button {
+    margin: 20px;
+    background: #5b3aa4;
+    color: white;
+    border-radius: 14px;
+    text-align: center;
+    padding: 16px;
+    font-weight: 600;
+    letter-spacing: .5px;
+  }
+
+  .info {
+    margin: 0 20px 20px;
+    font-size: 13px;
+    color: #666;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+  }
+
+  .section {
+    margin: 20px;
+  }
+
+  .actions {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+
+  .action {
+    flex: 1;
+    background: #f3f0fb;
+    border-radius: 12px;
+    padding: 10px;
+    font-size: 13px;
+    text-align: center;
+    color: #5b3aa4;
+    font-weight: 500;
+  }
+
+  .label {
+    font-size: 12px;
+    color: #999;
+    margin-bottom: 4px;
+  }
+
+  .value {
+    font-size: 14px;
+    font-weight: 500;
+  }
+</style>
+</head>
+
+<body>
+
+<div class="header"></div>
+
+<div class="card">
+
+  <div class="image">
+    <h1>EYL - Ennakkolippu 6.2.2026</h1>
+    <p>Vanhojen Tanssit @ Finlandia-Talo</p>
+    <p class="price">45,00 €</p>
+  </div>
+
+  <div class="button">
+    MARK TICKET AS USED
+  </div>
+
+  <div class="info">
+    ⓘ Ticket must only be used during inspection or while redeeming it.
+    <b>Do not use the ticket in advance</b>
+  </div>
+
+  <div class="section">
+    <div class="actions">
+      <div class="action">✉️ Send ticket</div>
+      <div class="action">📅 Add to calendar</div>
+      <div class="action">ℹ️ Show description</div>
+    </div>
+
+    <div class="label">Ticket ID</div>
+    <div class="value">fa14c0850a15a...</div>
+
+    <br>
+
+    <div class="label">Event</div>
+    <div class="value">
+      Viralliset Vanhojenjatkot @ Finlandia-Talo - PE<br>
+      6.2.2026
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
